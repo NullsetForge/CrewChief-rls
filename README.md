@@ -8,7 +8,7 @@
 
 It gets your PC ready before you fly, and puts back what it closed when you land.
 
-**Download: back soon, a new release is being prepared**
+**[Download Crew Chief](https://github.com/NullsetForge/CrewChief-rls/releases/latest)**
 
 </div>
 
@@ -31,7 +31,7 @@ to put things back.
 
 ## Install
 
-1. Download `CrewChief-v….zip` from the latest release. It is offline for now and will be back soon.
+1. Download `CrewChief-v….zip` from the [latest release](https://github.com/NullsetForge/CrewChief-rls/releases/latest).
 2. Extract it to a normal folder, such as `C:\Games\Crew Chief`. Not `Program Files`.
 3. Run `NullsetForge.CrewChief.exe`. Do not run it as administrator.
 4. If Windows SmartScreen warns you, click **More info**, then **Run anyway**. We have not bought a
@@ -70,7 +70,7 @@ You choose all of this in setup, and you can change it later in Settings.
 | Feature | At first | What it does |
 |---|---|---|
 | **VR or 2D** | You choose | You can fly a single flight in 2D without changing your settings |
-| **Windows HDR** | Off | Turns HDR off for VR and back on afterwards. Needs a small free tool |
+| **Windows HDR** | Off | Turns HDR off for VR and back on afterwards |
 | **Sound devices** | Off | Sets your headset and microphone before DCS starts, then puts the old ones back |
 | **Windows theme** | Off | Switches to light or dark for the flight |
 | **DLSS** (Nvidia) | On | Puts a newer DLSS file in DCS, keeps the original and sets preset M |
